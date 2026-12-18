@@ -1,0 +1,6 @@
+streamlit==1.68.0
+transformers==4.57.3
+torch==2.15.0
+sentencepiece
+pymupdf
+rouge-score==0.1.2
